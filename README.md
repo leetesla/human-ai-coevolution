@@ -1,0 +1,83 @@
+# Human–AI Coevolution · 人机协同进化
+
+探索、理解、验证并持续扩展人类与 AI 组成的联合智能系统的能力。
+
+本项目起源于一个实践问题：如何更好地使用 AI？随着 AI 能力和工具不断变化，问题逐渐扩展到智能增强、能力发现、并行自动迭代、认知方式进化和个人建模。
+
+## 研究愿景
+
+人的时间、注意力、知识和执行资源有限。每一种经过验证的新能力，都可能迁移到许多不同的任务，形成长期累积价值。
+
+项目的核心问题包括：
+
+- 如何及时发现 AI 能力的变化，并准确选择任务与协作方式？
+- 如何让 AI 自主探索自身能力，创造新工具并积累可复用技能？
+- 如何通过并行探索、竞争性验证和自动迭代，实现持续改进？
+- 如何将人类已有的优秀认知方式建模、组合、挑战和进化？
+- 如何建立可更新的个人模型，优化整个人机联合系统？
+- 如何从历史研究、其他学科和科幻设想中发现尚未探索的可能性？
+
+## 研究原则
+
+> 这项任务是否可以通过一种尚未了解或尚未充分利用的 AI 能力，以更高的效率、更大的规模或全新的方式完成？
+
+| 原则 | 内容 |
+| --- | --- |
+| [智能增强](principles/intelligence-augmentation.md) | 将智能增强视为可复用、可迁移的能力投资 |
+| [能力认知校准](principles/ai-capability-calibration.md) | 随模型、工具及环境变化更新能力判断 |
+| [并行迭代](principles/parallel-iteration.md) | 以多样化探索和反馈驱动改进 |
+| [递归改进](principles/recursive-improvement.md) | 同时优化成果、方法、工具及改进过程 |
+| [开放式探索](principles/open-ended-exploration.md) | 发现未知问题、方法及有价值的中间成果 |
+
+## 研究地图
+
+```mermaid
+flowchart TD
+    A["已有知识与认知方法"] --> C["认知模型与技能库"]
+    B["AI 与外部工具"] --> C
+    D["科幻和未来设想"] --> E["新问题与假设"]
+    C --> F["并行探索与迭代"]
+    E --> F
+    F --> G["独立验证"]
+    G --> H["新能力与新知识"]
+    H --> C
+    H --> I["人机联合系统增强"]
+    I --> E
+```
+
+### 研究方向
+
+- [AI 能力发现](research/ai-capability-discovery.md)
+- [认知模型进化](research/cognitive-model-evolution.md)
+- [个人建模](research/personal-modeling.md)
+- [人机协同进化](research/human-ai-coevolution.md)
+- [集体智能](research/collective-intelligence.md)
+- [验证工程](research/verification-engineering.md)
+- [智能哲学](research/philosophy-of-intelligence.md)
+
+### 文献与设想
+
+- [思想源流](literature/intellectual-history.md)
+- [当代讨论](literature/contemporary-discussions.md)
+- [递归自我改进](literature/recursive-self-improvement.md)
+- [开放式学习](literature/open-ended-learning.md)
+- [科幻中的智能形态](literature/science-fiction.md)
+- [开源项目](literature/open-source-projects.md)
+
+### 思想演化记录
+
+- [2026-12-04 · 研究起点](journal/2026-12-04.md)
+
+### 实验规划
+
+- [能力发现](experiments/capability-discovery/README.md)
+- [提示词进化](experiments/prompt-evolution/README.md)
+- [认知智能体](experiments/cognitive-agents/README.md)
+- [并行推理](experiments/parallel-reasoning/README.md)
+- [自我建模](experiments/self-modeling/README.md)
+
+所有实验计划均从待验证的假设出发。通过版本记录、基线、独立评价和可复现的反馈积累结果。
+
+## 许可证
+
+[MIT](LICENSE)
