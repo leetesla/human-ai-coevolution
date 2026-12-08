@@ -41,6 +41,8 @@ flowchart TD
     F --> G["独立验证"]
     G --> H["新能力与新知识"]
     H --> C
+    C --> J["认知算子、知识激活与元认知"]
+    J --> F
     H --> I["人机联合系统增强"]
     I --> E
 ```
@@ -49,6 +51,10 @@ flowchart TD
 
 - [AI 能力发现](research/ai-capability-discovery.md)
 - [认知模型进化](research/cognitive-model-evolution.md)
+- [认知工程](research/cognitive-engineering.md)
+- [主动知识激活](research/active-knowledge-activation.md)
+- [元认知优化](research/metacognitive-optimization.md)
+- [认知算子库（含 JSON 注册表）](cognitive-operators/README.md)
 - [个人建模](research/personal-modeling.md)
 - [人机协同进化](research/human-ai-coevolution.md)
 - [集体智能](research/collective-intelligence.md)
@@ -63,10 +69,12 @@ flowchart TD
 - [开放式学习](literature/open-ended-learning.md)
 - [科幻中的智能形态](literature/science-fiction.md)
 - [开源项目](literature/open-source-projects.md)
+- [认知科学与跨领域思维方法](literature/cognitive-science-and-thinking.md)
 
 ### 思想演化记录
 
 - [2026-12-04 · 研究起点](journal/2026-12-04.md)
+- [2026-12-08 · 从能力调用到认知工程](journal/2026-12-08.md)
 
 ### 实验规划
 
@@ -75,6 +83,11 @@ flowchart TD
 - [认知智能体](experiments/cognitive-agents/README.md)
 - [并行推理](experiments/parallel-reasoning/README.md)
 - [自我建模](experiments/self-modeling/README.md)
+- [类比推理](experiments/analogical-reasoning/README.md)
+- [知识激活](experiments/knowledge-activation/README.md)
+- [认知算子搜索](experiments/cognitive-operator-search/README.md)
+- [元推理](experiments/metareasoning/README.md)
+- [解除认知固着](experiments/defixation/README.md)
 
 所有实验计划均从待验证的假设出发。通过版本记录、基线、独立评价和可复现的反馈积累结果。
 

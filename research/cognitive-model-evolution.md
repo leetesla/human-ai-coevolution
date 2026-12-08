@@ -46,3 +46,8 @@
 随后尝试修改推理步骤、组合多种认知机制、产生全新模型，并在新的测试任务中进行评估。
 
 研究目标包括发现超出既有认知模型的新方法，以及提高产生、评价和改进认知方法的效率。参见[认知智能体实验](../experiments/cognitive-agents/README.md)与[MAP-Elites](https://arxiv.org/abs/1504.04909)。
+
+
+## 表征改变与认知固着
+
+同一问题可用因果网络、动力系统、概率、关系图、程序和其他表征理解；切换表示、解除自设约束、减法与功能转用可能解锁新的求解操作。将认知模型分解成可执行算子，而非只模仿历史人物的风格。参见[认知工程](cognitive-engineering.md)、[认知算子库](../cognitive-operators/README.md)和[解除固着实验](../experiments/defixation/README.md)。

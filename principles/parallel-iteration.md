@@ -29,6 +29,11 @@ flowchart TD
 
 量变可以产生质变，其前提包括有效的探索机制、足够的多样性及可以累积的真实改进。应通过实验比较迭代收益与计算成本，并研究适合不同问题的资源分配方式。
 
+
+## 认知多样性与固着
+
+多个 AI 输出不等于多个独立思路。采用不同表征、独立上下文、跨领域类比、竞争性假说及独立评价，避免先展示某个答案导致锚定。研究提示在部分创作和设计任务中生成式 AI 可能降低整体多样性或加剧固着，见[文献地图](../literature/cognitive-science-and-thinking.md)。
+
 ## 参考
 
 - [Anthropic, How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system)

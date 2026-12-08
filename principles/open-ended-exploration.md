@@ -112,6 +112,11 @@ flowchart LR
 
 长期目标不仅是解决某个卡点，而是不断提高发现、选择、创造和验证路径的能力。
 
+
+## 搜索认知空间
+
+除了搜索现实行动路径，也要搜索问题表征、隐含约束、知识连接、认知操作及其组合。主动通过结构类比而非仅领域关键词寻找其他领域的解法；允许认知性行动产生信息、减法消除中间目标。详见[认知工程](../research/cognitive-engineering.md)、[主动知识激活](../research/active-knowledge-activation.md)和[认知算子库](../cognitive-operators/README.md)。
+
 ## 参考
 
 - [Kenneth Stanley & Joel Lehman, Why Greatness Cannot Be Planned](https://link.springer.com/book/10.1007/978-3-319-15524-1)

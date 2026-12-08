@@ -38,6 +38,11 @@ AI 应在以下情况出现时，主动提出经过判断的新可能性：
 
 能力记录需要随环境变化持续更新。成功案例、失败案例及外部独立评价均具有信息价值。
 
+
+## 能力主动激活与功能转用
+
+知道一种能力存在并不等于在适当任务中调用它。将工具抽象为输入、输出、基本操作和约束，主动搜索新用途与组合；先用代表性材料实测，再形成可靠流程。参见[主动知识激活](../research/active-knowledge-activation.md)与[知识激活实验](../experiments/knowledge-activation/README.md)。
+
 ## 参考
 
 - [Navigating the Jagged Technological Frontier](https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/)

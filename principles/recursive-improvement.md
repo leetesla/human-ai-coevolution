@@ -26,6 +26,11 @@
 
 迭代过程中需要保留版本、数据、指标和失败记录。分别比较任务表现、跨任务泛化与资源成本，并为优化机制使用独立的测试任务。
 
+
+## 认知算子及其生成机制
+
+改进对象也包括认知算子的定义、触发条件、组合、调度和验证机制。记录每条认知路径的结果与成本，在独立任务中检验，避免优化器只针对主观评价过拟合。参见[认知工程](../research/cognitive-engineering.md)与[认知算子搜索实验](../experiments/cognitive-operator-search/README.md)。
+
 ## 参考
 
 - [Engelbart, Bootstrapping Our Collective IQ](https://dougengelbart.org/content/view/174/)
