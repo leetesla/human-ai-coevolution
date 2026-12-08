@@ -43,6 +43,11 @@ AI 应在以下情况出现时，主动提出经过判断的新可能性：
 
 知道一种能力存在并不等于在适当任务中调用它。将工具抽象为输入、输出、基本操作和约束，主动搜索新用途与组合；先用代表性材料实测，再形成可靠流程。参见[主动知识激活](../research/active-knowledge-activation.md)与[知识激活实验](../experiments/knowledge-activation/README.md)。
 
+
+## 能力激发与未来能力期权
+
+模型的默认表现不等于适当激发、工具增强、并行验证或新工具构造后的系统表现。逐项实测而非假定能力层级收益。主动发现旧瓶颈新解、能力与经济任务的匹配，并研究合法数据、实验接口等可适配未来能力的资产。参见[能力变化驱动机会发现](../research/capability-driven-opportunity-discovery.md)和[METR 能力激发指南](https://evaluations.metr.org/elicitation-protocol/)。
+
 ## 参考
 
 - [Navigating the Jagged Technological Frontier](https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/)

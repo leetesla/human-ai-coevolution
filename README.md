@@ -19,6 +19,10 @@
 
 ## 研究原则
 
+> 在共同目标下，我们分别独立探索，发现彼此没有意识到的问题，相互挑战，并通过现实反馈共同进化。
+>
+> 不以人的局限约束 AI，不以 AI 的局限约束整个系统，不以当前系统的局限约束未来可能构造的系统。
+
 > 这项任务是否可以通过一种尚未了解或尚未充分利用的 AI 能力，以更高的效率、更大的规模或全新的方式完成？
 
 | 原则 | 内容 |
@@ -28,6 +32,7 @@
 | [并行迭代](principles/parallel-iteration.md) | 以多样化探索和反馈驱动改进 |
 | [递归改进](principles/recursive-improvement.md) | 同时优化成果、方法、工具及改进过程 |
 | [开放式探索](principles/open-ended-exploration.md) | 发现未知问题、方法及有价值的中间成果 |
+| [双主动协同进化与开放能力边界](principles/dual-initiative-coevolution.md) | 独立探索、相互挑战、共同盲区发现及现实反馈 |
 
 ## 研究地图
 
@@ -45,6 +50,10 @@ flowchart TD
     J --> F
     H --> I["人机联合系统增强"]
     I --> E
+    E --> K["自主任务生成与开放探索"]
+    K --> F
+    G --> L["可执行技能与现实反馈"]
+    L --> K
 ```
 
 ### 研究方向
@@ -57,6 +66,9 @@ flowchart TD
 - [认知算子库（含 JSON 注册表）](cognitive-operators/README.md)
 - [个人建模](research/personal-modeling.md)
 - [人机协同进化](research/human-ai-coevolution.md)
+- [自主问题发现与任务生成](research/autonomous-task-discovery.md)
+- [开放式智能基础设施](research/open-intelligence-infrastructure.md)
+- [能力变化驱动的机会发现](research/capability-driven-opportunity-discovery.md)
 - [集体智能](research/collective-intelligence.md)
 - [验证工程](research/verification-engineering.md)
 - [智能哲学](research/philosophy-of-intelligence.md)
@@ -88,6 +100,8 @@ flowchart TD
 - [认知算子搜索](experiments/cognitive-operator-search/README.md)
 - [元推理](experiments/metareasoning/README.md)
 - [解除认知固着](experiments/defixation/README.md)
+- [对话轨迹与主动性分析](experiments/conversation-trace-analysis/README.md)
+- [历史瓶颈重估](experiments/bottleneck-reassessment/README.md)
 
 所有实验计划均从待验证的假设出发。通过版本记录、基线、独立评价和可复现的反馈积累结果。
 

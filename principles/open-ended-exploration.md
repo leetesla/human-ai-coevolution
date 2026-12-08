@@ -117,6 +117,11 @@ flowchart LR
 
 除了搜索现实行动路径，也要搜索问题表征、隐含约束、知识连接、认知操作及其组合。主动通过结构类比而非仅领域关键词寻找其他领域的解法；允许认知性行动产生信息、减法消除中间目标。详见[认知工程](../research/cognitive-engineering.md)、[主动知识激活](../research/active-knowledge-activation.md)和[认知算子库](../cognitive-operators/README.md)。
 
+
+## 共同盲区与开放采样
+
+目标驱动搜索之外，保留能力驱动、异常驱动与无预设用途的开放采样。既挑战已有解法，也挑战问题表示、目标候选、评价和探索机制。不得将人或 AI 当前已知空间当作完整空间。参见[双主动协同原则](dual-initiative-coevolution.md)。
+
 ## 参考
 
 - [Kenneth Stanley & Joel Lehman, Why Greatness Cannot Be Planned](https://link.springer.com/book/10.1007/978-3-319-15524-1)

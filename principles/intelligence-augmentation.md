@@ -23,6 +23,11 @@
 
 在面对复杂任务时，主动检查是否存在尚未充分利用的 AI 能力，以及是否可以扩大目标、重构求解方式。在可行的情况下，以真实任务验证新能力。
 
+
+## 不以当前主体的能力为上限
+
+区分实际调用、当前可用、可获得及可创造的能力。目标可以反向推导所需能力，再寻找、组合或创造工具。默认人的知识有局限，也默认 AI 可能有未知局限，不因人的认知边界缩小独立探索范围。遵守真实约束，用实测校准能力。参见[双主动协同原则](dual-initiative-coevolution.md)。
+
 ## 相关研究
 
 - [Douglas Engelbart, Augmenting Human Intellect (1962)](https://www.dougengelbart.org/pubs/augment-3906-Framework.html)
