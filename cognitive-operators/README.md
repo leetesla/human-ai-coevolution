@@ -21,6 +21,15 @@
 | 远域随机与反常假设（random-provocation） | 思路高度同质 | 引入陌生概念或反常假设，提取可检验机制 |
 | 独立验证（independent-validation） | 候选机制已生成 | 用独立数据、反例、模拟与实验检验 |
 
+| 知识层级扩展（knowledge-taxonomic-expansion） | 已知概念但领域地图不完整 | 向上寻找父类，向下寻找子类，横向寻找兄弟概念与替代方法；核对多种分类体系 |
+| 知识关系扩展（knowledge-relation-expansion） | 已发现高价值概念、论文或项目 | 沿引用、被引、作者、数据集、工具、实践、竞争方法等关系探索；维护去重前沿 |
+| 外部知识地图注入（external-knowledge-map） | 搜索结果高度重复或未知领域不可见 | 抽样扫描外部学科、行业、专利、任务及工具分类；保留远域候选 |
+| 知识类型覆盖审计（knowledge-type-audit） | 研究集中于少数信息类别 | 检查概念、方法、工具、数据、人物、社区、案例、失败、机会及能力等维度；补充空白 |
+| 递归知识前沿搜索（knowledge-frontier-search） | 新知识不断生成后续入口 | 记录来源、关系、深度、状态和成本；按信息价值及多样性选择下一节点，保留随机探索 |
+| 知识深度分配（knowledge-depth-allocation） | 知识候选多而注意力有限 | 先获取名称、用途和适用条件；按决策价值增加原理、实践及深入研究 |
+
+知识扩充算子的研究线索见[知识发现文献地图](../literature/knowledge-discovery.md)，其 source 为 knowledge-discovery。具体执行和评价参见[系统性知识扩充](../research/systematic-knowledge-expansion.md)。
+
 ## 组合方法
 
 目标还原 → 表征转换 → 约束检查 → 结构类比 → 能力转用 → 认知性行动 → 独立验证。

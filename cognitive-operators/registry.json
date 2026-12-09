@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "status": "experimental",
   "operators": [
     {
@@ -182,6 +182,84 @@
       "failure": "避免事后信息与数据泄漏",
       "validation": "记录误报、失败及复现",
       "source": "strong-inference",
+      "status": "candidate"
+    },
+    {
+      "id": "knowledge-taxonomic-expansion",
+      "name": "知识层级扩展",
+      "target": "概念与分类",
+      "trigger": "已知概念但领域地图不完整",
+      "procedure": "向上寻找父类，向下寻找子类，横向寻找兄弟概念与替代方法；核对多种分类体系",
+      "prompt": "针对当前目标执行知识层级扩展：向上寻找父类，向下寻找子类，横向寻找兄弟概念与替代方法；核对多种分类体系。区分来源事实、推断与假说，给出可验证增量。",
+      "example": "从聚类扩展到表示学习、异常检测与主动搜索",
+      "failure": "分类体系可能重叠或过时，不当作唯一真理",
+      "validation": "比较新增概念的有效性及不同地图覆盖",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "knowledge-relation-expansion",
+      "name": "知识关系扩展",
+      "target": "知识图谱与搜索前沿",
+      "trigger": "已发现高价值概念、论文或项目",
+      "procedure": "沿引用、被引、作者、数据集、工具、实践、竞争方法等关系探索；维护去重前沿",
+      "prompt": "针对当前目标执行知识关系扩展：沿引用、被引、作者、数据集、工具、实践、竞争方法等关系探索；维护去重前沿。区分来源事实、推断与假说，给出可验证增量。",
+      "example": "从流程挖掘论文寻找 OCEL、PM4Py 和相关数据",
+      "failure": "递归搜索可能固化种子偏差",
+      "validation": "与独立种子搜索比较新增有效节点和关系",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "external-knowledge-map",
+      "name": "外部知识地图注入",
+      "target": "知识空间",
+      "trigger": "搜索结果高度重复或未知领域不可见",
+      "procedure": "抽样扫描外部学科、行业、专利、任务及工具分类；保留远域候选",
+      "prompt": "针对当前目标执行外部知识地图注入：抽样扫描外部学科、行业、专利、任务及工具分类；保留远域候选。区分来源事实、推断与假说，给出可验证增量。",
+      "example": "扫描 OpenAlex、ACM CCS、Hugging Face Tasks",
+      "failure": "分类并不等于现实知识全集，不能宣称覆盖所有未知",
+      "validation": "测量独立新领域和有效新路径发现率",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "knowledge-type-audit",
+      "name": "知识类型覆盖审计",
+      "target": "主题与知识类型矩阵",
+      "trigger": "研究集中于少数信息类别",
+      "procedure": "检查概念、方法、工具、数据、人物、社区、案例、失败、机会及能力等维度；补充空白",
+      "prompt": "针对当前目标执行知识类型覆盖审计：检查概念、方法、工具、数据、人物、社区、案例、失败、机会及能力等维度；补充空白。区分来源事实、推断与假说，给出可验证增量。",
+      "example": "补搜失败 Bot、数据集和非日语社区",
+      "failure": "不为填满矩阵而收集无价值资料",
+      "validation": "对照自由搜索的有效发现数及成本",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "knowledge-frontier-search",
+      "name": "递归知识前沿搜索",
+      "target": "待探索队列",
+      "trigger": "新知识不断生成后续入口",
+      "procedure": "记录来源、关系、深度、状态和成本；按信息价值及多样性选择下一节点，保留随机探索",
+      "prompt": "针对当前目标执行递归知识前沿搜索：记录来源、关系、深度、状态和成本；按信息价值及多样性选择下一节点，保留随机探索。区分来源事实、推断与假说，给出可验证增量。",
+      "example": "从已知 Botter 扩散，同时引入独立语言种子",
+      "failure": "避免无止境递归和伪精确评分",
+      "validation": "比较预算内有效新增路径及重复率",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "knowledge-depth-allocation",
+      "name": "知识深度分配",
+      "target": "学习深度",
+      "trigger": "知识候选多而注意力有限",
+      "procedure": "先获取名称、用途和适用条件；按决策价值增加原理、实践及深入研究",
+      "prompt": "针对当前目标执行知识深度分配：先获取名称、用途和适用条件；按决策价值增加原理、实践及深入研究。区分来源事实、推断与假说，给出可验证增量。",
+      "example": "先理解流程挖掘能从日志恢复流程，再按需求学习 PM4Py",
+      "failure": "浅层认知不等于能正确使用",
+      "validation": "测量延迟调用时的正确迁移与时间成本",
+      "source": "knowledge-discovery",
       "status": "candidate"
     }
   ]

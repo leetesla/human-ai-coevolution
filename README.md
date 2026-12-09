@@ -12,6 +12,7 @@
 
 - 如何及时发现 AI 能力的变化，并准确选择任务与协作方式？
 - 如何让 AI 自主探索自身能力，创造新工具并积累可复用技能？
+- 如何有章法地扩充知识空间，发现人和 AI 都尚未意识到的概念、方法、工具及关系？
 - 如何通过并行探索、竞争性验证和自动迭代，实现持续改进？
 - 如何将人类已有的优秀认知方式建模、组合、挑战和进化？
 - 如何建立可更新的个人模型，优化整个人机联合系统？
@@ -38,7 +39,11 @@
 
 ```mermaid
 flowchart TD
-    A["已有知识与认知方法"] --> C["认知模型与技能库"]
+    X["外部知识地图、文献、实践与陌生领域"] --> Y["系统性知识扩充"]
+    Y --> A["已有知识与认知方法"]
+    A --> C["认知模型与技能库"]
+    G --> Y
+    J --> Y
     B["AI 与外部工具"] --> C
     D["科幻和未来设想"] --> E["新问题与假设"]
     C --> F["并行探索与迭代"]
@@ -62,6 +67,7 @@ flowchart TD
 - [认知模型进化](research/cognitive-model-evolution.md)
 - [认知工程](research/cognitive-engineering.md)
 - [主动知识激活](research/active-knowledge-activation.md)
+- [系统性知识扩充：解决不知道自己不知道（S）](research/systematic-knowledge-expansion.md)
 - [元认知优化](research/metacognitive-optimization.md)
 - [认知算子库（含 JSON 注册表）](cognitive-operators/README.md)
 - [个人建模](research/personal-modeling.md)
@@ -82,11 +88,13 @@ flowchart TD
 - [科幻中的智能形态](literature/science-fiction.md)
 - [开源项目](literature/open-source-projects.md)
 - [认知科学与跨领域思维方法](literature/cognitive-science-and-thinking.md)
+- [知识发现与扩充](literature/knowledge-discovery.md)
 
 ### 思想演化记录
 
 - [2026-12-04 · 研究起点](journal/2026-12-04.md)
 - [2026-12-08 · 从能力调用到认知工程](journal/2026-12-08.md)
+- [2026-12-09 · 从问题求解到知识空间扩充](journal/2026-12-09.md)
 
 ### 实验规划
 
@@ -97,6 +105,7 @@ flowchart TD
 - [自我建模](experiments/self-modeling/README.md)
 - [类比推理](experiments/analogical-reasoning/README.md)
 - [知识激活](experiments/knowledge-activation/README.md)
+- [系统性知识扩充](experiments/knowledge-expansion/README.md)
 - [认知算子搜索](experiments/cognitive-operator-search/README.md)
 - [元推理](experiments/metareasoning/README.md)
 - [解除认知固着](experiments/defixation/README.md)
