@@ -54,3 +54,9 @@ flowchart TD
 这些是迁移研究的入口，不证明本系统已经实现。来源来自前序调研，具体任务与结论需在后续实验中复核。
 
 参见[双主动协同原则](../principles/dual-initiative-coevolution.md)与[历史瓶颈重估实验](../experiments/bottleneck-reassessment/README.md)。
+
+## 从问题触发到独立发现
+
+任务生成不只是对已知目标寻找下一步，也应检查未知知识、方法、能力、工具、机会、问题、约束与目标候选。利用外部知识分类、实际 AI 使用数据、历史失败和真实任务集生成独立研究入口；比较局部优化与全局资源配置。用户有权决定是否改变目标。
+
+详见[独立主动发现](proactive-discovery.md)及[主动性遗漏实验](../experiments/missed-initiative/README.md)。运行时需显式给独立探索分配预算，不能假设知识原则会自动触发行动。

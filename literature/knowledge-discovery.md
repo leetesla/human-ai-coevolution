@@ -33,3 +33,12 @@
 [PM4Py](https://github.com/process-intelligence-solutions/pm4py) 与 [OCEL](https://www.ocel-standard.org/)（流程挖掘）；[Rotki](https://github.com/rotki/rotki)（加密会计）；[APOLLO](https://github.com/sec-study-dev/apollo) 与 [Ethereum Bot Detection](https://github.com/Tommel71/Ethereum-Bot-Detection)（Bot 行为研究）；[BERT4ETH](https://arxiv.org/abs/2303.18138)（链上行为表示）。这些不是收益保证或经过本项目验证的推荐。
 
 参见[知识扩充框架](../research/systematic-knowledge-expansion.md)与[跨领域认知文献](cognitive-science-and-thinking.md)。
+
+## 主动发现与外部行为数据
+
+- [PROPER Agents 论文入口](https://aclanthology.org/2026.findings-acl.2082/) 与 [候选数据集](https://huggingface.co/datasets/itsgupta/proper-agents-data)：前序对话将其作为隐含问题维度发现的研究线索；书目、方法及可用性尚待独立核验。
+- [Awesome Proactive Agent](https://github.com/LowEntropyAI/awesome-proactive-agent)、[ProactiveInquirer](https://dolev31.github.io/ProactiveInquirer/)：主动式 Agent 研究线索。
+- [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/EconomicIndex)：公开聚合 AI 使用数据，可研究任务与职业维度的用法；不是私人对话数据。
+- [METR Time Horizons](https://evals.alignment.org/time-horizons/)：观察模型完成特定任务的能力变化；不能外推为任意实际任务能力。
+
+以上来自前序对话的候选链接，本次同步未重新核验全部文献与数据，不将研究主张当作本项目验证结果。更多专业词表及目录见[结构化知识数据源](knowledge-data-sources.md)。

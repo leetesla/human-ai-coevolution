@@ -13,6 +13,7 @@
 - 如何及时发现 AI 能力的变化，并准确选择任务与协作方式？
 - 如何让 AI 自主探索自身能力，创造新工具并积累可复用技能？
 - 如何有章法地扩充知识空间，发现人和 AI 都尚未意识到的概念、方法、工具及关系？
+- 如何让重要发现不以人先提出问题为必要前提，并用可检验的方法减少主动性遗漏？
 - 如何通过并行探索、竞争性验证和自动迭代，实现持续改进？
 - 如何将人类已有的优秀认知方式建模、组合、挑战和进化？
 - 如何建立可更新的个人模型，优化整个人机联合系统？
@@ -57,6 +58,9 @@ flowchart TD
     I --> E
     E --> K["自主任务生成与开放探索"]
     K --> F
+    X --> N["独立主动发现与未知空间探索"]
+    N --> K
+    L --> N
     G --> L["可执行技能与现实反馈"]
     L --> K
 ```
@@ -73,6 +77,7 @@ flowchart TD
 - [个人建模](research/personal-modeling.md)
 - [人机协同进化](research/human-ai-coevolution.md)
 - [自主问题发现与任务生成](research/autonomous-task-discovery.md)
+- [独立主动发现与主动性遗漏（S）](research/proactive-discovery.md)
 - [开放式智能基础设施](research/open-intelligence-infrastructure.md)
 - [能力变化驱动的机会发现](research/capability-driven-opportunity-discovery.md)
 - [集体智能](research/collective-intelligence.md)
@@ -89,6 +94,7 @@ flowchart TD
 - [开源项目](literature/open-source-projects.md)
 - [认知科学与跨领域思维方法](literature/cognitive-science-and-thinking.md)
 - [知识发现与扩充](literature/knowledge-discovery.md)
+- [结构化知识数据源与术语目录](literature/knowledge-data-sources.md)
 
 ### 思想演化记录
 
@@ -110,6 +116,7 @@ flowchart TD
 - [元推理](experiments/metareasoning/README.md)
 - [解除认知固着](experiments/defixation/README.md)
 - [对话轨迹与主动性分析](experiments/conversation-trace-analysis/README.md)
+- [主动性遗漏与发现提前量实验](experiments/missed-initiative/README.md)
 - [历史瓶颈重估](experiments/bottleneck-reassessment/README.md)
 
 所有实验计划均从待验证的假设出发。通过版本记录、基线、独立评价和可复现的反馈积累结果。
