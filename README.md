@@ -4,6 +4,12 @@
 
 本项目起源于一个实践问题：如何更好地使用 AI？随着 AI 能力和工具不断变化，问题逐渐扩展到智能增强、能力发现、并行自动迭代、认知方式进化和个人建模。
 
+## 最高优先级长期研究任务
+
+**[命运级信息与重大机会发现](research/life-changing-opportunities.md)**
+
+主动寻找可能长期改变人生轨迹、财富、认知能力与选择自由的信息和机会。优先验证那些能改变重大决策、具有时间窗口或能打开全新路径的发现，记录发现提前量、实际影响与失败成本。
+
 ## 研究愿景
 
 人的时间、注意力、知识和执行资源有限。每一种经过验证的新能力，都可能迁移到许多不同的任务，形成长期累积价值。
@@ -67,6 +73,7 @@ flowchart TD
 
 ### 研究方向
 
+- [命运级信息与重大机会发现](research/life-changing-opportunities.md)（最高优先级 · 长期）
 - [突破语言、感官与理解的限制](research/cognitive-limits.md)
 - [AI 能力发现](research/ai-capability-discovery.md)
 - [认知模型进化](research/cognitive-model-evolution.md)
