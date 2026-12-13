@@ -67,6 +67,7 @@ flowchart TD
 
 ### 研究方向
 
+- [突破语言、感官与理解的限制](research/cognitive-limits.md)
 - [AI 能力发现](research/ai-capability-discovery.md)
 - [认知模型进化](research/cognitive-model-evolution.md)
 - [认知工程](research/cognitive-engineering.md)
@@ -101,9 +102,11 @@ flowchart TD
 - [2026-12-04 · 研究起点](journal/2026-12-04.md)
 - [2026-12-08 · 从能力调用到认知工程](journal/2026-12-08.md)
 - [2026-12-09 · 从问题求解到知识空间扩充](journal/2026-12-09.md)
+- [2026-12-13 · 哪些环节值得人亲自参与？](journal/2026-12-13.md)
 
 ### 实验规划
 
+- [100 倍能力提升的对照实验](experiments/100x/README.md)
 - [能力发现](experiments/capability-discovery/README.md)
 - [提示词进化](experiments/prompt-evolution/README.md)
 - [认知智能体](experiments/cognitive-agents/README.md)
