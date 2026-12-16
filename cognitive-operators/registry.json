@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "status": "experimental",
   "operators": [
     {
@@ -220,6 +220,19 @@
       "example": "扫描 OpenAlex、ACM CCS、Hugging Face Tasks",
       "failure": "分类并不等于现实知识全集，不能宣称覆盖所有未知",
       "validation": "测量独立新领域和有效新路径发现率",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "practitioner-learning",
+      "name": "实践者经验追踪",
+      "target": "实践者的探索记录与判断变化",
+      "trigger": "进入陌生领域、寻找机会、准备从零开发或多轮检索仍在重复",
+      "procedure": "从成果找到实践者，对照前后记录，还原改变判断的证据。沿引用与争议扩展，另找独立来源，提取新问题并设计迁移检验。",
+      "prompt": "围绕目标同时研究问题和做过这件事的人。谁在什么证据下改变了做法？它让我们多问了什么、改变了哪项决定？列出原始记录、反例和可推翻判断的最小实验。",
+      "example": "从开发日志发现筛选范围可能过窄，先用规模各异的已知样本检验检测器是否漏检。",
+      "failure": "只读成功复盘、把同源转述当成独立证据，或忽略当时与当前的条件差异。",
+      "validation": "在同等预算的未见任务中，对照主题检索，比较经核验的决策改变、错误发现与人工审核成本。",
       "source": "knowledge-discovery",
       "status": "candidate"
     },

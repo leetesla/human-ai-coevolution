@@ -80,6 +80,7 @@ flowchart TD
 - [认知工程](research/cognitive-engineering.md)
 - [主动知识激活](research/active-knowledge-activation.md)
 - [系统性知识扩充：解决不知道自己不知道（S）](research/systematic-knowledge-expansion.md)
+- [把实践者当作知识索引](research/learning-from-practitioners.md) · 从他人的试错与修正中发现自己还没想到的问题
 - [元认知优化](research/metacognitive-optimization.md)
 - [认知算子库（含 JSON 注册表）](cognitive-operators/README.md)
 - [个人建模](research/personal-modeling.md)
