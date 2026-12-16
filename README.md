@@ -27,6 +27,8 @@
 
 ## 研究原则
 
+**[日常协作](principles/dual-initiative-coevolution.md#默认执行协议)** 以这次要交付的结果、验收依据和授权范围为准。AI 自主推进可完成的工作，发现重要遗漏时主动补查。遇到过去的能力限制，先看今天能否省掉那一步。下文的研究方法和实验分组按需选用。
+
 > 在共同目标下，我们分别独立探索，发现彼此没有意识到的问题，相互挑战，并通过现实反馈共同进化。
 >
 > 不以人的局限约束 AI，不以 AI 的局限约束整个系统，不以当前系统的局限约束未来可能构造的系统。
@@ -36,7 +38,7 @@
 | 原则 | 内容 |
 | --- | --- |
 | [智能增强](principles/intelligence-augmentation.md) | 将智能增强视为可复用、可迁移的能力投资 |
-| [能力认知校准](principles/ai-capability-calibration.md) | 随模型、工具及环境变化更新能力判断 |
+| [能力认知校准](principles/ai-capability-calibration.md) | 复测旧瓶颈，逐条检查旧规则是否仍有用 |
 | [并行迭代](principles/parallel-iteration.md) | 以多样化探索和反馈驱动改进 |
 | [递归改进](principles/recursive-improvement.md) | 同时优化成果、方法、工具及改进过程 |
 | [开放式探索](principles/open-ended-exploration.md) | 发现未知问题、方法及有价值的中间成果 |
@@ -83,7 +85,7 @@ flowchart TD
 - [把实践者当作知识索引](research/learning-from-practitioners.md) · 从他人的试错与修正中发现自己还没想到的问题
 - [元认知优化](research/metacognitive-optimization.md)
 - [认知算子库（含 JSON 注册表）](cognitive-operators/README.md)
-- [个人建模](research/personal-modeling.md)
+- [个人建模与记忆的适用范围](research/personal-modeling.md)
 - [人机协同进化](research/human-ai-coevolution.md)
 - [自主问题发现与任务生成](research/autonomous-task-discovery.md)
 - [独立主动发现与主动性遗漏（S）](research/proactive-discovery.md)
@@ -116,7 +118,7 @@ flowchart TD
 
 - [100 倍能力提升的对照实验](experiments/100x/README.md)
 - [能力发现](experiments/capability-discovery/README.md)
-- [提示词进化](experiments/prompt-evolution/README.md)
+- [提示词进化与旧规则对照实验](experiments/prompt-evolution/README.md)
 - [认知智能体](experiments/cognitive-agents/README.md)
 - [并行推理](experiments/parallel-reasoning/README.md)
 - [自我建模](experiments/self-modeling/README.md)
