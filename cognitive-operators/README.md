@@ -23,6 +23,7 @@
 | 知识层级扩展（knowledge-taxonomic-expansion） | 已知概念但领域地图不完整 | 向上寻找父类，向下寻找子类，横向寻找兄弟概念与替代方法；核对多种分类体系 |
 | 知识关系扩展（knowledge-relation-expansion） | 已发现高价值概念、论文或项目 | 沿引用、被引、作者、数据集、工具、实践、竞争方法等关系探索；维护去重前沿 |
 | 外部知识地图注入（external-knowledge-map） | 搜索结果高度重复或未知领域不可见 | 抽样扫描外部学科、行业、专利、任务及工具分类；保留远域候选 |
+| [利用外部已有结构触发联想](../research/external-structures.md)（external-structures） | 研究对象已有可查的结构，或按主题检索反复得到相似答案 | 从条目及其关系推导可观察的事实和新用途，用反例检查原计划 |
 | [实践者经验追踪](../research/learning-from-practitioners.md)（practitioner-learning） | 进入陌生领域或多轮检索仍在重复 | 对照前后记录，还原判断变化，提取新问题并独立检验 |
 | 知识类型覆盖审计（knowledge-type-audit） | 研究集中于少数信息类别 | 检查概念、方法、工具、数据、人物、社区、案例、失败、机会及能力等维度；补充空白 |
 | 递归知识前沿搜索（knowledge-frontier-search） | 新知识不断生成后续入口 | 记录来源、关系、深度、状态和成本；按信息价值及多样性选择下一节点，保留随机探索 |

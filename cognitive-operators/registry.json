@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "status": "experimental",
   "operators": [
     {
@@ -220,6 +220,19 @@
       "example": "扫描 OpenAlex、ACM CCS、Hugging Face Tasks",
       "failure": "分类并不等于现实知识全集，不能宣称覆盖所有未知",
       "validation": "测量独立新领域和有效新路径发现率",
+      "source": "knowledge-discovery",
+      "status": "candidate"
+    },
+    {
+      "id": "external-structures",
+      "name": "利用外部已有结构触发联想",
+      "target": "研究对象已有的目录、接口、字段、流程及其关系",
+      "trigger": "开放研究中有现成结构可查，或按主题检索反复得到相似答案",
+      "procedure": "保留原计划，独立查阅对象的原始结构。跨组抽样，读出动作、条件、输入输出与例外。通过反查、组合、衍生或转用提出新问题，核实可能改变决定的线索。",
+      "prompt": "假如不知道关键术语，沿研究对象的哪些结构仍能发现它？实际查看条目，说明它让我们多问了什么，用什么反例检验，以及哪一步因此改变。",
+      "example": "从预约表发现不同预约编号能对应同一时段，把取消记录与补订、到场记录关联后再判断空置。",
+      "failure": "只列名称，沿用原关键词过滤全部条目，把目录当作完整现实，或把假设用途当成实测结果。",
+      "validation": "在同等预算的新任务中与直接按主题研究对照，比较关键问题首次出现时间、经核实的决策改变、误判和复核成本。",
       "source": "knowledge-discovery",
       "status": "candidate"
     },
